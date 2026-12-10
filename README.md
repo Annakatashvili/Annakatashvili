@@ -1,5 +1,6 @@
 # Anna Katashvili
 **Growth & Performance Marketer for AI startups · Digital Strategist · Researcher in AI platform business models**
+
 📍 Tbilisi, Georgia (UTC+4) · Remote · Works EU and US hours
 
 I help B2B and PLG software companies turn spend and traffic into activated, paying users. I connect paid acquisition, analytics and customer-journey research into one growth system.
