@@ -1,0 +1,33 @@
+# Anna Katashvili
+**Growth & Performance Marketer for AI startups · Digital Strategist · Researcher in AI platform business models**
+📍 Tbilisi, Georgia (UTC+4) · Remote · Works EU and US hours
+
+I help B2B and PLG software companies turn spend and traffic into activated, paying users. I connect paid acquisition, analytics and customer-journey research into one growth system.
+
+---
+
+### What I do
+- **Paid acquisition:** Google Ads (I run multiple client accounts from one manager account), Meta Ads, LinkedIn Ads, programmatic display and video (DV360)
+- **Measurement:** GA4, UTM governance, landing-page experiments, monthly performance reporting for leadership
+- **Customer journey & lifecycle:** I research digital touchpoints and turn what I find into changes to funnels, pages and messaging
+- **SEO and AI-search visibility (AEO):** technical SEO, structured data, and how brands show up in AI answers
+- **Research:** digital transformation, AI-powered platform business models, platform ecosystems
+
+### Selected results
+- **196 leads at a $91 blended CPL in two months: B2B SaaS launch for [Nebi](https://nebi.com)** (identity verification/KYC, HRIS, AI customer support) across the US, Georgia and Türkiye. LinkedIn at $121, within plan. DV360 and display (~$4K) ran the awareness funnel. Before lead gen, an awareness phase reached 13.2M impressions and 1.78M video views ($1.39 CPM). Creative tests there showed short-form video reached a 64% 25%-view rate, against 10% for the 75-second hero video.
+- **SEO and AEO for a Danish glamping brand, 6 months, run end to end.** I set up Search Console and Bing Webmaster Tools, fixed indexing, and put structured-data (schema) markup live. Daily organic clicks **+219%** (late July → early December 2026), daily search impressions +22%, and average position improved by 22% (8.8 → 6.9). Growth came in the low season.
+- **+40% high-margin direct bookings in 6 months, at target ROAS.** Full-funnel Google and Meta campaigns for two premier boutique hotel brands in Georgia.
+- **−27% blended cost per conversion** for a commercial coworking brand. I rebuilt the full-funnel testing roadmap across creative hooks, ad messaging and landing-page CRO.
+
+### Proof of work
+| Repo | What it shows |
+|---|---|
+| [AI Startup Growth Teardowns](https://github.com/Annakatashvili/ai-startup-growth-teardowns) | Go-to-market analysis of AI startups (Lovable, Enterpret), built only from public evidence: scorecards and experiment backlogs |
+| Nebi Launch Case Study *(coming)* | B2B SaaS launch across 3 markets: plan vs actual, awareness to lead gen |
+| SEO & AEO Programme *(coming)* | 6 months of SEO and AI-search work for a hospitality brand: Search Console and Bing setup, indexing fixes, schema, AI Overview visibility |
+
+### Stack
+`Google Ads` `Meta Ads` `LinkedIn Ads` `DV360` `GA4` `Google Search Console` `Bing Webmaster Tools`
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/anna-katashvili/) · [anna.katashvili@gmail.com](mailto:anna.katashvili@gmail.com)
