@@ -9,6 +9,7 @@ I help AI startups and B2B software companies turn marketing spend into activate
 | Result | Client | What I did |
 |---|---|---|
 | **196 leads at a $91 blended cost per lead** in two months | **AI startup:** launch of its multi-product B2B SaaS in the US, Georgia and Türkiye | Awareness first, then lead generation. LinkedIn came in at $121 per lead, within plan |
+| **+20% monthly repeat usage, +14% first-purchase conversion** | App of a petroleum and energy company in Georgia | Mapped the journey from download to repeat purchase using GA4, CRM data, surveys and social listening. The company acted on three of my five recommendations: simpler onboarding, automated push with personalised offers, and a campaign for people who downloaded but never bought |
 | **+219% daily organic clicks**, late July to early December 2026, in the low season | Danish glamping brand | SEO and AI-search visibility end to end: search console setup, indexing fixes, structured data. Average position went from 8.8 to 6.9 |
 | **+40% high-margin direct bookings** in six months, at target ROAS | Two premier boutique hotel brands in Georgia | Full-funnel Google and Meta campaigns |
 | **About −35% cost per sign-up** | Commercial coworking brand | Rebuilt the testing roadmap across creative hooks, ad messaging and landing pages |
