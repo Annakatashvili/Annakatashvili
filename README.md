@@ -1,9 +1,9 @@
 # Anna Katashvili
-**Digital strategy and paid media consultant · PhD, researcher in digital transformation and AI platform business models**
+**Growth and paid media strategist for AI startups · PhD, researcher in AI platform business models**
 
 📍 Tbilisi, Georgia (UTC+4) · Remote · Works EU and US hours
 
-I help companies decide where to put their marketing budget, run the campaigns, and show what worked. My plans keep measured numbers and assumptions apart, and the tools I use for that are public below.
+I help AI startups and B2B software companies turn marketing spend into activated, paying users. I connect paid acquisition, analytics and customer-journey research into one growth system. My plans keep measured numbers and assumptions apart, and the AI skills I use for that are public below.
 
 ### Selected results
 | Result | Client | What I did |
@@ -13,17 +13,18 @@ I help companies decide where to put their marketing budget, run the campaigns, 
 | **+40% high-margin direct bookings** in six months, at target ROAS | Two premier boutique hotel brands in Georgia | Full-funnel Google and Meta campaigns |
 | **About −35% cost per sign-up** | Commercial coworking brand | Rebuilt the testing roadmap across creative hooks, ad messaging and landing pages |
 
-### Open-source tools
+### Open-source AI skills
 | Repo | What it does |
 |---|---|
 | [digital-marketing-skills](https://github.com/Annakatashvili/digital-marketing-skills) | Builds funnel media plans in the client's own Excel format, with every number marked as measured, estimated or assumed. Also reviews ad accounts and diagnoses funnels. Includes an anonymised plan built for a real client brief |
 | [seo-aeo-skills](https://github.com/Annakatashvili/seo-aeo-skills) | Evidence-graded audit kit for agencies and consultants: a 38-check SEO and AI-search audit, fix and page-rewrite workflows, and a 58-check GA4 audit |
 
 ### What I do
-- **Digital strategy and research:** customer-journey research turned into changes to funnels, pages and messaging
 - **Paid acquisition:** Google Ads, Meta Ads, LinkedIn Ads, programmatic display and video (DV360)
 - **Measurement:** GA4, UTM governance, landing-page experiments, monthly reporting for leadership
+- **Customer journey:** research on digital touchpoints, turned into changes to funnels, pages and messaging
 - **SEO and AI-search visibility:** technical SEO, structured data, and how brands show up in AI answers
+- **Research:** digital transformation, AI-powered platform business models, platform ecosystems
 
 ### Research and publications
 PhD in Business Administration (digital transformation), University of Georgia, with a research visit at Sapienza University of Rome. [ORCID](https://orcid.org/0009-0002-7958-5138)
