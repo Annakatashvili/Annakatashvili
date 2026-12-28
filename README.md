@@ -36,4 +36,7 @@ PhD in Business Administration (digital transformation), University of Georgia, 
 `Google Ads` `Meta Ads` `LinkedIn Ads` `DV360` `GA4` `Google Tag Manager` `Looker Studio` `HubSpot` `Google Search Console` `Bing Webmaster Tools`
 
 ### Contact
-[Portfolio](https://portfolio.annakatashvili.com) · [LinkedIn](https://www.linkedin.com/in/anna-katashvili/) · [anna.katashvili@gmail.com](mailto:anna.katashvili@gmail.com)
+[![annakatashvili.com](https://img.shields.io/badge/annakatashvili.com-4d4d4d?style=for-the-badge)](https://annakatashvili.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anna-katashvili/)
+
+[Portfolio](https://portfolio.annakatashvili.com) · [anna.katashvili@gmail.com](mailto:anna.katashvili@gmail.com)
