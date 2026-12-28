@@ -24,6 +24,7 @@ I help B2B and PLG software companies turn spend and traffic into activated, pay
 | Repo | What it shows |
 |---|---|
 | [seo-aeo-skills](https://github.com/Annakatashvili/seo-aeo-skills) | Open-source, evidence-graded audit kit for agencies and consultants: a 38-check SEO and AI-search audit, fix and page-rewrite workflows, and a 58-check GA4 audit |
+| [digital-marketing-skills](https://github.com/Annakatashvili/digital-marketing-skills) | Open-source paid media toolkit for Claude: funnel media plans in the client's own Excel format, with every number marked as measured, estimated or assumed, plus ad-account reviews and funnel diagnosis. Includes an anonymised plan built for a real client brief |
 
 ### Research & publications
 PhD in Business Administration (digital transformation), University of Georgia, with a research visit at Sapienza University of Rome
