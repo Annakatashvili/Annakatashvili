@@ -1,4 +1,4 @@
-# Anna Katashvili 🌊
+# I am Anna  🌊
 **Growth and paid media strategist for AI startups · PhD, researcher in AI platform business models**
 
 📍 Tbilisi, Georgia (UTC+4) · Remote · Works EU and US hours
